@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "Space Mono", monospace;
+  
+  --color-brand-cyan: #00f2ff;
+  --color-brand-pink: #ff00f2;
+}
+
+:root {
+  --bg: #050505;
+  --accent-cyan: #00f2ff;
+  --accent-pink: #ff00f2;
+  --glass: rgba(255, 255, 255, 0.03);
+  --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+/* Atmospheric Ambient Glow from Design Spec */
+.atmosphere-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 80% 20%, rgba(0, 242, 255, 0.13) 0%, transparent 45%), 
+              radial-gradient(circle at 20% 80%, rgba(255, 0, 242, 0.08) 0%, transparent 55%);
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Custom Neon Gloss Utilities for Futuristic Theme */
+.neon-glow-cyan {
+  text-shadow: 0 0 10px rgba(0, 242, 255, 0.6), 0 0 20px rgba(0, 242, 255, 0.3);
+}
+
+.neon-glow-magenta {
+  text-shadow: 0 0 10px rgba(255, 0, 242, 0.6), 0 0 20px rgba(255, 0, 242, 0.3);
+}
+
+/* Custom Glassmorphism from Immersive UI spec */
+.glass-blur-panel {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-blur-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Immersive UI Specific Left-bordered Status Cards */
+.immersive-status-card {
+  background: rgba(255, 255, 255, 0.02);
+  border-left: 2px solid var(--accent-cyan);
+  padding: 20px;
+  border-radius: 4px 16px 16px 4px;
+}
+
+.immersive-status-card-pink {
+  background: rgba(255, 255, 255, 0.02);
+  border-left: 2px solid var(--accent-pink);
+  padding: 20px;
+  border-radius: 4px 16px 16px 4px;
+}
+
+/* Custom indicator pulses */
+.pulse-cyan {
+  width: 8px;
+  height: 8px;
+  background: var(--accent-cyan);
+  border-radius: 50%;
+  box-shadow: 0 0 10px var(--accent-cyan);
+}
+
+/* Scrollbar customization */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(5, 5, 5, 0.8);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}

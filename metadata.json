@@ -1,0 +1,6 @@
+{
+  "name": "Futuristic Luxury Cafe",
+  "description": "Experience an architectural masterpiece: a futuristic luxury cafe featuring modern aesthetic dining, digital holographic menu customization, sci-fi coffee brewing, and smart generative AI barista flavor pairings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
